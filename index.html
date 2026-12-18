@@ -564,7 +564,7 @@ var DAY_COLORS=['#2b6cb0','#c05621','#276749','#553c9a','#9b2c2c','#975a16'];
 var DAYS=['월','화','수','목','금','토'];
 var TIMES=[];
 var _h,_m;
-for(_h=12;_h<=22;_h++){for(_m=0;_m<60;_m+=10){if(_h===22&&_m>0){break;}TIMES.push(_h+':'+(_m===0?'00':(_m<10?'0'+_m:''+_m)));}}
+for(_h=10;_h<=22;_h++){for(_m=0;_m<60;_m+=10){if(_h===22&&_m>0){break;}TIMES.push(_h+':'+(_m===0?'00':(_m<10?'0'+_m:''+_m)));}}
 
 var FORCE_ONETIME=['내방상담','댄스원데이','보컬체크','촬영','보강'];
 function applyForceOneTime(clsVal){var cb=document.getElementById('f-onetime');if(!cb){return;}if(FORCE_ONETIME.indexOf(clsVal)>=0){cb.checked=true;cb.disabled=true;}else{cb.disabled=false;}}
